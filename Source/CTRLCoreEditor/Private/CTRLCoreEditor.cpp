@@ -3,7 +3,7 @@
 
 #include "CTRLCoreEditor.h"
 
-#include "CTRLCoreEditor/CTRLThumbnailRenderer.h"
+#include "CTRLThumbnailRenderer.h"
 
 #define LOCTEXT_NAMESPACE "FCTRLCoreEditorModule"
 

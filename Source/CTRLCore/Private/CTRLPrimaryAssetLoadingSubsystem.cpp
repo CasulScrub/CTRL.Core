@@ -1,7 +1,7 @@
 ﻿// SPDX-FileCopyrightText: © 2025 NTY.studio
 // SPDX-License-Identifier: MIT
 
-#include "CTRLCore/CTRLPrimaryAssetLoadingSubsystem.h"
+#include "CTRLPrimaryAssetLoadingSubsystem.h"
 
 #if WITH_EDITOR
 #include "Editor.h"
