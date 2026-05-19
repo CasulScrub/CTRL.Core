@@ -5,7 +5,7 @@
 
 #include "ContentBrowserDataSubsystem.h"
 
-#include "CTRLCore/CTRLAssetThumbnails.h"
+#include "CTRLAssetThumbnails.h"
 
 #include "Engine/Texture2D.h"
 

@@ -5,7 +5,7 @@
 
 #include "CoreMinimal.h"
 
-#include "CTRLCore/CTRLPrimaryAssetLoadingSubsystem.h"
+#include "CTRLPrimaryAssetLoadingSubsystem.h"
 
 #include "Engine/AssetManager.h"
 #include "Engine/BlueprintGeneratedClass.h"

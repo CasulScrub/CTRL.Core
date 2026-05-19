@@ -5,7 +5,7 @@
 
 #include "AssetRegistry/AssetDataToken.h"
 
-#include "CTRLCore/CTRLCore.h"
+#include "CTRLCore.h"
 
 #include "GameFramework/Actor.h"
 
